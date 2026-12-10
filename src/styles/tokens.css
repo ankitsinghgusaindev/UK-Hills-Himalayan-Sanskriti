@@ -1,0 +1,79 @@
+/* Design tokens: Himalayan palette.
+   snow (page), glacier blue (sky and water), pine and meadow green (forests and bugyals),
+   amber (prayer-lamp accent for calls to action). */
+@layer tokens {
+  :root {
+    /* brand */
+    --primary: #1b7fb0;        /* glacier blue, links and eyebrows */
+    --primary-soft: #8fdcff;   /* ice, for use on dark */
+    --amber: #f8b400;          /* calls to action */
+    --amber-deep: #f59e0b;
+    --meadow: #4f8a3c;         /* bugyal green */
+    --meadow-deep: #2f6b3a;
+    --pine: #173f31;           /* deep forest */
+    --pine-deep: #0c2a20;
+
+    /* surfaces */
+    --snow: #f5f9f7;           /* page background */
+    --card: #ffffff;
+    --surface: #e9f2ec;        /* tinted panels */
+    --cyan: var(--primary);    /* alias kept for older rules */
+    --navy: var(--pine);       /* text on amber buttons */
+    --navy-deep: var(--pine-deep);
+    --glass: rgba(255, 255, 255, 0.82);
+    --tint: #e9f2ec;
+
+    /* text */
+    --heading: #14332a;
+    --text: #34483f;
+    --muted: #62756b;
+    --line: rgba(20, 51, 42, 0.12);
+    --line-strong: rgba(20, 51, 42, 0.22);
+    --danger: #b3261e;
+    --success: #1f7a4a;
+    --warn-text: #8a5a00;
+    --info-text: #1b6fa8;
+
+    /* gradients */
+    --grad-brand: linear-gradient(135deg, #2e8fc2, #1b6f9e);
+    --grad-sun: linear-gradient(135deg, var(--amber), var(--amber-deep));
+    --grad-forest: linear-gradient(135deg, var(--meadow-deep), var(--pine));
+    --grad-hero: linear-gradient(180deg, #e7f4fb 0%, var(--snow) 100%);
+
+    /* type */
+    --font-display: "Fraunces", Georgia, serif;
+    --font-body: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --fs-xs: 0.78rem;
+    --fs-sm: 0.9rem;
+    --fs-md: 1rem;
+    --fs-lg: 1.15rem;
+    --fs-xl: clamp(1.3rem, 2vw, 1.6rem);
+    --fs-2xl: clamp(1.9rem, 3.6vw, 2.9rem);
+    --fs-3xl: clamp(2.6rem, 6.2vw, 5.2rem);
+
+    /* space and shape */
+    --s-1: 0.25rem; --s-2: 0.5rem; --s-3: 0.75rem; --s-4: 1rem;
+    --s-5: 1.5rem; --s-6: 2rem; --s-7: 3rem; --s-8: 4.5rem; --s-9: 6rem;
+    --radius-sm: 10px;
+    --radius: 18px;
+    --radius-lg: 28px;
+    --radius-pill: 999px;
+    --container: 1220px;
+
+    /* elevation */
+    --shadow-sm: 0 6px 18px rgba(23, 63, 49, 0.1);
+    --shadow: 0 18px 44px rgba(23, 63, 49, 0.16);
+    --shadow-glow: 0 0 0 1px rgba(27, 127, 176, 0.18), 0 20px 50px rgba(27, 127, 176, 0.16);
+
+    /* motion */
+    --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+    --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+    --dur-fast: 0.2s;
+    --dur: 0.45s;
+    --dur-slow: 0.9s;
+
+    /* layers */
+    --z-header: 100;
+    --z-modal: 200;
+  }
+}

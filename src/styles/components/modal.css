@@ -1,0 +1,49 @@
+@layer components {
+  .modal-overlay {
+    position: fixed; inset: 0; z-index: var(--z-modal);
+    display: grid; place-items: center; padding: var(--s-4);
+    background: rgba(12, 42, 32, 0.45); backdrop-filter: blur(8px);
+    animation: fade-in 0.3s ease both;
+  }
+  .modal {
+    position: relative; width: min(640px, 100%); max-height: min(90vh, 900px); overflow-y: auto;
+    padding: clamp(1.4rem, 4vw, 2.2rem); border-radius: var(--radius-lg);
+    background: var(--card); border: 1px solid var(--line); box-shadow: var(--shadow);
+    animation: scale-in 0.45s var(--ease-out) both;
+    scrollbar-width: thin;
+  }
+  .modal__close {
+    position: absolute; top: var(--s-4); right: var(--s-4);
+    width: 2.4rem; height: 2.4rem; border-radius: 50%; border: 1px solid var(--line-strong);
+    background: var(--surface); color: var(--heading); display: grid; place-items: center;
+    transition: transform var(--dur) var(--ease-spring), background var(--dur-fast);
+  }
+  .modal__close:hover { transform: rotate(90deg); background: var(--danger); color: var(--navy); }
+
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s-2); margin: var(--s-2) 0 var(--s-6); list-style: none; padding: 0; }
+  .steps li { display: grid; gap: var(--s-2); font-size: var(--fs-xs); color: var(--muted); font-weight: 700; }
+  .steps li::before {
+    content: ""; height: 4px; border-radius: 4px; background: var(--surface);
+    transition: background var(--dur) var(--ease-out);
+  }
+  .steps li[data-state="done"]::before, .steps li[data-state="current"]::before { background: var(--grad-brand); }
+  .steps li[data-state="current"] { color: var(--heading); }
+
+  .price-table { width: 100%; border-collapse: collapse; margin-block: var(--s-4); }
+  .price-table td { padding: var(--s-3) 0; border-bottom: 1px dashed var(--line); }
+  .price-table td:last-child { text-align: right; font-weight: 700; color: var(--heading); }
+  .price-table tfoot td { border-bottom: none; font-size: var(--fs-lg); font-family: var(--font-display); color: var(--meadow-deep); }
+
+  .checkmark {
+    width: 84px; height: 84px; margin: 0 auto var(--s-4); border-radius: 50%;
+    display: grid; place-items: center; font-size: 2.4rem; color: var(--pine);
+    background: var(--grad-sun); animation: scale-in 0.6s var(--ease-spring) both, pulse-ring 1.8s 0.6s ease-out 2;
+  }
+}
+
+@layer components {
+  .success { display: grid; gap: var(--s-4); }
+  .success h2 { font-size: var(--fs-2xl); }
+  .success .card-plain { margin-block: var(--s-2); }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.85em; color: var(--cyan); background: var(--surface); padding: 0.1rem 0.4rem; border-radius: 6px; }
+}

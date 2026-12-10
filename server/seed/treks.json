@@ -1,0 +1,834 @@
+[
+  {
+    "title": "Mussoorie",
+    "district": "Dehradun",
+    "category": "district",
+    "purpose": "Leisure",
+    "duration": "3 Days / 2 Nights",
+    "best_season": "March - June",
+    "price": 5999
+  },
+  {
+    "title": "Landour",
+    "district": "Dehradun",
+    "category": "district",
+    "purpose": "Leisure",
+    "duration": "2 Days / 1 Night",
+    "best_season": "All Year",
+    "price": 4999
+  },
+  {
+    "title": "Robber's Cave",
+    "district": "Dehradun",
+    "category": "district",
+    "purpose": "Adventure",
+    "duration": "1 Day",
+    "best_season": "All Year",
+    "price": 999
+  },
+  {
+    "title": "Sahastradhara",
+    "district": "Dehradun",
+    "category": "district",
+    "purpose": "Leisure",
+    "duration": "1 Day",
+    "best_season": "All Year",
+    "price": 799
+  },
+  {
+    "title": "Tapkeshwar Temple",
+    "district": "Dehradun",
+    "category": "district",
+    "purpose": "Pilgrimage",
+    "duration": "1 Day",
+    "best_season": "All Year",
+    "price": 499
+  },
+  {
+    "title": "Har Ki Pauri",
+    "district": "Haridwar",
+    "category": "district",
+    "purpose": "Pilgrimage",
+    "duration": "2 Days",
+    "best_season": "All Year",
+    "price": 2999
+  },
+  {
+    "title": "Mansa Devi Temple",
+    "district": "Haridwar",
+    "category": "district",
+    "purpose": "Pilgrimage",
+    "duration": "1 Day",
+    "best_season": "All Year",
+    "price": 1499
+  },
+  {
+    "title": "Chandi Devi Temple",
+    "district": "Haridwar",
+    "category": "district",
+    "purpose": "Pilgrimage",
+    "duration": "1 Day",
+    "best_season": "All Year",
+    "price": 1499
+  },
+  {
+    "title": "Kedarkantha Trek",
+    "district": "Uttarkashi",
+    "category": "district",
+    "purpose": "Trekking",
+    "duration": "5 Days",
+    "best_season": "Dec - Apr",
+    "price": 7999
+  },
+  {
+    "title": "Har Ki Dun Trek",
+    "district": "Uttarkashi",
+    "category": "district",
+    "purpose": "Trekking",
+    "duration": "7 Days",
+    "best_season": "Mar - Jun",
+    "price": 10999
+  },
+  {
+    "title": "Dayara Bugyal",
+    "district": "Uttarkashi",
+    "category": "district",
+    "purpose": "Camping",
+    "duration": "4 Days",
+    "best_season": "All Year",
+    "price": 6999
+  },
+  {
+    "title": "Gangotri",
+    "district": "Uttarkashi",
+    "category": "district",
+    "purpose": "Pilgrimage",
+    "duration": "3 Days",
+    "best_season": "May - Oct",
+    "price": 5999
+  },
+  {
+    "title": "Gaumukh Trek",
+    "district": "Uttarkashi",
+    "category": "district",
+    "purpose": "Adventure",
+    "duration": "5 Days",
+    "best_season": "May - Oct",
+    "price": 8999
+  },
+  {
+    "title": "Auli",
+    "district": "Chamoli",
+    "category": "district",
+    "purpose": "Adventure",
+    "duration": "4 Days",
+    "best_season": "Dec - Mar",
+    "price": 12999
+  },
+  {
+    "title": "Valley of Flowers",
+    "district": "Chamoli",
+    "category": "district",
+    "purpose": "Trekking",
+    "duration": "6 Days",
+    "best_season": "Jul - Sep",
+    "price": 9999
+  },
+  {
+    "title": "Badrinath",
+    "district": "Chamoli",
+    "category": "district",
+    "purpose": "Pilgrimage",
+    "duration": "3 Days",
+    "best_season": "May - Oct",
+    "price": 5999
+  },
+  {
+    "title": "Hemkund Sahib",
+    "district": "Chamoli",
+    "category": "district",
+    "purpose": "Pilgrimage",
+    "duration": "4 Days",
+    "best_season": "Jun - Sep",
+    "price": 7999
+  },
+  {
+    "title": "Mana Village",
+    "district": "Chamoli",
+    "category": "district",
+    "purpose": "Culture",
+    "duration": "2 Days",
+    "best_season": "May - Oct",
+    "price": 4999
+  },
+  {
+    "title": "Kedarnath",
+    "district": "Rudraprayag",
+    "category": "district",
+    "purpose": "Pilgrimage",
+    "duration": "4 Days",
+    "best_season": "May - Oct",
+    "price": 8999
+  },
+  {
+    "title": "Chopta",
+    "district": "Rudraprayag",
+    "category": "district",
+    "purpose": "Adventure",
+    "duration": "3 Days",
+    "price": 5999
+  },
+  {
+    "title": "Tungnath",
+    "district": "Rudraprayag",
+    "category": "district",
+    "purpose": "Trekking",
+    "duration": "3 Days",
+    "price": 5999
+  },
+  {
+    "title": "Chandrashila",
+    "district": "Rudraprayag",
+    "category": "district",
+    "purpose": "Adventure",
+    "duration": "3 Days",
+    "price": 5999
+  },
+  {
+    "title": "Khirsu",
+    "district": "Pauri Garhwal",
+    "category": "district",
+    "purpose": "Leisure",
+    "duration": "2 Days / 1 Night",
+    "best_season": "March - June, September - November",
+    "price": 3999
+  },
+  {
+    "title": "Lansdowne",
+    "district": "Pauri Garhwal",
+    "category": "district",
+    "purpose": "Leisure",
+    "duration": "3 Days / 2 Nights",
+    "best_season": "Throughout Year",
+    "price": 5999
+  },
+  {
+    "title": "Tarkeshwar Mahadev",
+    "district": "Pauri Garhwal",
+    "category": "district",
+    "purpose": "Pilgrimage",
+    "duration": "2 Days / 1 Night",
+    "best_season": "March - November",
+    "price": 3499
+  },
+  {
+    "title": "Kandoliya",
+    "district": "Pauri Garhwal",
+    "category": "district",
+    "purpose": "Adventure",
+    "duration": "1 Day",
+    "best_season": "Throughout Year",
+    "price": 1499
+  },
+  {
+    "title": "Satpuli",
+    "district": "Pauri Garhwal",
+    "category": "district",
+    "purpose": "Leisure",
+    "duration": "2 Days / 1 Night",
+    "best_season": "October - April",
+    "price": 2999
+  },
+  {
+    "title": "Dugadda",
+    "district": "Pauri Garhwal",
+    "category": "district",
+    "purpose": "Nature",
+    "duration": "2 Days / 1 Night",
+    "best_season": "October - June",
+    "price": 2499
+  },
+  {
+    "title": "Jwalpa Devi Temple",
+    "district": "Pauri Garhwal",
+    "category": "district",
+    "purpose": "Pilgrimage",
+    "duration": "1 Day",
+    "best_season": "Throughout Year",
+    "price": 999
+  },
+  {
+    "title": "Bharat Nagar (Srinagar Garhwal Region)",
+    "district": "Pauri Garhwal",
+    "category": "district",
+    "purpose": "Culture",
+    "duration": "2 Days / 1 Night",
+    "best_season": "Throughout Year",
+    "price": 2999
+  },
+  {
+    "title": "Tehri Lake",
+    "district": "Tehri Garhwal",
+    "category": "district",
+    "purpose": "Adventure",
+    "duration": "2 Days / 1 Night",
+    "best_season": "October - June",
+    "price": 4999
+  },
+  {
+    "title": "Kanatal",
+    "district": "Tehri Garhwal",
+    "category": "district",
+    "purpose": "Leisure",
+    "duration": "3 Days / 2 Nights",
+    "best_season": "Throughout Year",
+    "price": 5999
+  },
+  {
+    "title": "Dhanaulti",
+    "district": "Tehri Garhwal",
+    "category": "district",
+    "purpose": "Leisure",
+    "duration": "2 Days / 1 Night",
+    "best_season": "March - June",
+    "price": 4499
+  },
+  {
+    "title": "Kunjapuri",
+    "district": "Tehri Garhwal",
+    "category": "district",
+    "purpose": "Adventure",
+    "duration": "1 Day",
+    "best_season": "October - April",
+    "price": 1999
+  },
+  {
+    "title": "Surkanda Devi",
+    "district": "Tehri Garhwal",
+    "category": "district",
+    "purpose": "Pilgrimage",
+    "duration": "1 Day",
+    "best_season": "March - November",
+    "price": 1499
+  },
+  {
+    "title": "New Tehri",
+    "district": "Tehri Garhwal",
+    "category": "district",
+    "purpose": "Leisure",
+    "duration": "2 Days / 1 Night",
+    "best_season": "Throughout Year",
+    "price": 3999
+  },
+  {
+    "title": "Kodia Jungle",
+    "district": "Tehri Garhwal",
+    "category": "district",
+    "purpose": "Adventure",
+    "duration": "2 Days / 1 Night",
+    "best_season": "October - May",
+    "price": 3499
+  },
+  {
+    "title": "Chamba",
+    "district": "Tehri Garhwal",
+    "category": "district",
+    "purpose": "Leisure",
+    "duration": "2 Days / 1 Night",
+    "best_season": "Throughout Year",
+    "price": 2999
+  },
+  {
+    "title": "Naini Lake",
+    "district": "Nainital",
+    "category": "district",
+    "purpose": "Leisure",
+    "duration": "2 Days / 1 Night",
+    "best_season": "Throughout Year",
+    "price": 4999
+  },
+  {
+    "title": "Bhimtal",
+    "district": "Nainital",
+    "category": "district",
+    "purpose": "Family",
+    "duration": "2 Days / 1 Night",
+    "best_season": "Throughout Year",
+    "price": 4499
+  },
+  {
+    "title": "Sattal",
+    "district": "Nainital",
+    "category": "district",
+    "purpose": "Nature",
+    "duration": "2 Days / 1 Night",
+    "best_season": "October - June",
+    "price": 3999
+  },
+  {
+    "title": "Naukuchiatal",
+    "district": "Nainital",
+    "category": "district",
+    "purpose": "Leisure",
+    "duration": "2 Days / 1 Night",
+    "best_season": "Throughout Year",
+    "price": 4499
+  },
+  {
+    "title": "Snow View Point",
+    "district": "Nainital",
+    "category": "district",
+    "purpose": "Adventure",
+    "duration": "1 Day",
+    "best_season": "October - April",
+    "price": 1499
+  },
+  {
+    "title": "Mall Road",
+    "district": "Nainital",
+    "category": "district",
+    "purpose": "Leisure",
+    "duration": "1 Day",
+    "best_season": "Throughout Year",
+    "price": 999
+  },
+  {
+    "title": "Tiffin Top",
+    "district": "Nainital",
+    "category": "district",
+    "purpose": "Adventure",
+    "duration": "1 Day",
+    "best_season": "October - June",
+    "price": 1999
+  },
+  {
+    "title": "Eco Cave Garden",
+    "district": "Nainital",
+    "category": "district",
+    "purpose": "Family",
+    "duration": "1 Day",
+    "best_season": "Throughout Year",
+    "price": 999
+  },
+  {
+    "title": "Hanuman Garhi",
+    "district": "Nainital",
+    "category": "district",
+    "purpose": "Pilgrimage",
+    "duration": "1 Day",
+    "best_season": "Throughout Year",
+    "price": 999
+  },
+  {
+    "title": "Pangot",
+    "district": "Nainital",
+    "category": "district",
+    "purpose": "Nature",
+    "duration": "2 Days / 1 Night",
+    "best_season": "October - May",
+    "price": 3999
+  },
+  {
+    "title": "Binsar",
+    "district": "Almora",
+    "category": "district",
+    "purpose": "Nature",
+    "duration": "2 Days / 1 Night",
+    "best_season": "October - June",
+    "price": 4999
+  },
+  {
+    "title": "Kasar Devi",
+    "district": "Almora",
+    "category": "district",
+    "purpose": "Spiritual",
+    "duration": "2 Days / 1 Night",
+    "best_season": "Throughout Year",
+    "price": 3999
+  },
+  {
+    "title": "Jageshwar",
+    "district": "Almora",
+    "category": "district",
+    "purpose": "Pilgrimage",
+    "duration": "2 Days / 1 Night",
+    "best_season": "March - November",
+    "price": 3999
+  },
+  {
+    "title": "Katarmal Sun Temple",
+    "district": "Almora",
+    "category": "district",
+    "purpose": "Culture",
+    "duration": "1 Day",
+    "best_season": "October - April",
+    "price": 1999
+  },
+  {
+    "title": "Bright End Corner",
+    "district": "Almora",
+    "category": "district",
+    "purpose": "Leisure",
+    "duration": "1 Day",
+    "best_season": "Throughout Year",
+    "price": 999
+  },
+  {
+    "title": "Dwarahat",
+    "district": "Almora",
+    "category": "district",
+    "purpose": "Culture",
+    "duration": "2 Days / 1 Night",
+    "best_season": "October - May",
+    "price": 2999
+  },
+  {
+    "title": "Chitai Golu Devta Temple",
+    "district": "Almora",
+    "category": "district",
+    "purpose": "Pilgrimage",
+    "duration": "1 Day",
+    "best_season": "Throughout Year",
+    "price": 999
+  },
+  {
+    "title": "Zero Point Binsar",
+    "district": "Almora",
+    "category": "district",
+    "purpose": "Nature",
+    "duration": "1 Day",
+    "best_season": "October - June",
+    "price": 1499
+  },
+  {
+    "title": "Kausani",
+    "district": "Bageshwar",
+    "category": "district",
+    "purpose": "Leisure",
+    "duration": "3 Days / 2 Nights",
+    "best_season": "Throughout Year",
+    "price": 5999
+  },
+  {
+    "title": "Pindari Glacier",
+    "district": "Bageshwar",
+    "category": "district",
+    "purpose": "Trekking",
+    "duration": "7 Days / 6 Nights",
+    "best_season": "April - June",
+    "price": 12999
+  },
+  {
+    "title": "Kafni Glacier",
+    "district": "Bageshwar",
+    "category": "district",
+    "purpose": "Trekking",
+    "duration": "6 Days / 5 Nights",
+    "best_season": "April - June",
+    "price": 10999
+  },
+  {
+    "title": "Baijnath Temple",
+    "district": "Bageshwar",
+    "category": "district",
+    "purpose": "Pilgrimage",
+    "duration": "1 Day",
+    "best_season": "Throughout Year",
+    "price": 999
+  },
+  {
+    "title": "Sunderdhunga Trek",
+    "district": "Bageshwar",
+    "category": "district",
+    "purpose": "Adventure",
+    "duration": "8 Days / 7 Nights",
+    "best_season": "May - June",
+    "price": 13999
+  },
+  {
+    "title": "Bagnath Temple",
+    "district": "Bageshwar",
+    "category": "district",
+    "purpose": "Pilgrimage",
+    "duration": "1 Day",
+    "best_season": "Throughout Year",
+    "price": 999
+  },
+  {
+    "title": "Vijaypur",
+    "district": "Bageshwar",
+    "category": "district",
+    "purpose": "Nature",
+    "duration": "2 Days / 1 Night",
+    "best_season": "October - June",
+    "price": 2999
+  },
+  {
+    "title": "Munsiyari",
+    "district": "Pithoragarh",
+    "category": "district",
+    "purpose": "Adventure",
+    "duration": "4 Days / 3 Nights",
+    "best_season": "March - June",
+    "price": 8999
+  },
+  {
+    "title": "Adi Kailash",
+    "district": "Pithoragarh",
+    "category": "district",
+    "purpose": "Pilgrimage",
+    "duration": "8 Days / 7 Nights",
+    "best_season": "May - October",
+    "price": 24999
+  },
+  {
+    "title": "Om Parvat",
+    "district": "Pithoragarh",
+    "category": "district",
+    "purpose": "Pilgrimage",
+    "duration": "7 Days / 6 Nights",
+    "best_season": "May - October",
+    "price": 19999
+  },
+  {
+    "title": "Dharchula",
+    "district": "Pithoragarh",
+    "category": "district",
+    "purpose": "Adventure",
+    "duration": "3 Days / 2 Nights",
+    "best_season": "March - November",
+    "price": 5999
+  },
+  {
+    "title": "Milam Glacier",
+    "district": "Pithoragarh",
+    "category": "district",
+    "purpose": "Trekking",
+    "duration": "8 Days / 7 Nights",
+    "best_season": "May - October",
+    "price": 14999
+  },
+  {
+    "title": "Birthi Falls",
+    "district": "Pithoragarh",
+    "category": "district",
+    "purpose": "Nature",
+    "duration": "1 Day",
+    "best_season": "July - October",
+    "price": 1499
+  },
+  {
+    "title": "Khalia Top",
+    "district": "Pithoragarh",
+    "category": "district",
+    "purpose": "Adventure",
+    "duration": "3 Days / 2 Nights",
+    "best_season": "December - March",
+    "price": 6999
+  },
+  {
+    "title": "Chaukori",
+    "district": "Pithoragarh",
+    "category": "district",
+    "purpose": "Leisure",
+    "duration": "2 Days / 1 Night",
+    "best_season": "Throughout Year",
+    "price": 4999
+  },
+  {
+    "title": "Askot",
+    "district": "Pithoragarh",
+    "category": "district",
+    "purpose": "Wildlife",
+    "duration": "2 Days / 1 Night",
+    "best_season": "October - April",
+    "price": 3999
+  },
+  {
+    "title": "Narayan Ashram",
+    "district": "Pithoragarh",
+    "category": "district",
+    "purpose": "Spiritual",
+    "duration": "2 Days / 1 Night",
+    "best_season": "May - October",
+    "price": 3499
+  },
+  {
+    "title": "Abbott Mount",
+    "district": "Champawat",
+    "category": "district",
+    "purpose": "Leisure",
+    "duration": "2 Days / 1 Night",
+    "best_season": "October - June",
+    "price": 4999
+  },
+  {
+    "title": "Lohaghat",
+    "district": "Champawat",
+    "category": "district",
+    "purpose": "Nature",
+    "duration": "2 Days / 1 Night",
+    "best_season": "Throughout Year",
+    "price": 3999
+  },
+  {
+    "title": "Mayawati Ashram",
+    "district": "Champawat",
+    "category": "district",
+    "purpose": "Spiritual",
+    "duration": "2 Days / 1 Night",
+    "best_season": "Throughout Year",
+    "price": 2999
+  },
+  {
+    "title": "Baleshwar Temple",
+    "district": "Champawat",
+    "category": "district",
+    "purpose": "Pilgrimage",
+    "duration": "1 Day",
+    "best_season": "Throughout Year",
+    "price": 999
+  },
+  {
+    "title": "Purnagiri Temple",
+    "district": "Champawat",
+    "category": "district",
+    "purpose": "Pilgrimage",
+    "duration": "2 Days / 1 Night",
+    "best_season": "October - April",
+    "price": 2999
+  },
+  {
+    "title": "Devidhura",
+    "district": "Champawat",
+    "category": "district",
+    "purpose": "Culture",
+    "duration": "2 Days / 1 Night",
+    "best_season": "July - September",
+    "price": 2999
+  },
+  {
+    "title": "Nanakmatta Sahib",
+    "district": "Udham Singh Nagar",
+    "category": "district",
+    "purpose": "Pilgrimage",
+    "duration": "2 Days / 1 Night",
+    "best_season": "Throughout Year",
+    "price": 2999
+  },
+  {
+    "title": "Atariya Temple",
+    "district": "Udham Singh Nagar",
+    "category": "district",
+    "purpose": "Pilgrimage",
+    "duration": "1 Day",
+    "best_season": "Throughout Year",
+    "price": 999
+  },
+  {
+    "title": "Giri Sarovar",
+    "district": "Udham Singh Nagar",
+    "category": "district",
+    "purpose": "Nature",
+    "duration": "1 Day",
+    "best_season": "October - March",
+    "price": 1499
+  },
+  {
+    "title": "Kashipur",
+    "district": "Udham Singh Nagar",
+    "category": "district",
+    "purpose": "Culture",
+    "duration": "2 Days / 1 Night",
+    "best_season": "October - March",
+    "price": 3999
+  },
+  {
+    "title": "Sitarganj",
+    "district": "Udham Singh Nagar",
+    "category": "district",
+    "purpose": "Leisure",
+    "duration": "2 Days / 1 Night",
+    "best_season": "October - April",
+    "price": 2999
+  },
+  {
+    "title": "Jim Corbett Region",
+    "district": "Udham Singh Nagar",
+    "category": "district",
+    "purpose": "Wildlife",
+    "duration": "3 Days / 2 Nights",
+    "best_season": "November - June",
+    "price": 8999
+  },
+  {
+    "title": "Char Dham Yatra",
+    "category": "custom",
+    "purpose": "Pilgrimage",
+    "duration": "10 Days",
+    "price": 24999
+  },
+  {
+    "title": "Do Dham Yatra",
+    "category": "custom",
+    "purpose": "Pilgrimage",
+    "duration": "6 Days",
+    "price": 14999
+  },
+  {
+    "title": "Adventure Uttarakhand",
+    "category": "custom",
+    "purpose": "Adventure",
+    "duration": "7 Days",
+    "price": 18999
+  },
+  {
+    "title": "Honeymoon Escape",
+    "category": "custom",
+    "purpose": "Leisure",
+    "duration": "5 Days",
+    "price": 15999
+  },
+  {
+    "title": "Kumaon Explorer",
+    "category": "custom",
+    "purpose": "Leisure",
+    "duration": "8 Days",
+    "price": 19999
+  },
+  {
+    "title": "Garhwal Explorer",
+    "category": "custom",
+    "purpose": "Leisure",
+    "duration": "8 Days",
+    "price": 19999
+  },
+  {
+    "title": "Wildlife Safari Tour",
+    "category": "custom",
+    "purpose": "Wildlife",
+    "duration": "4 Days",
+    "price": 9999
+  },
+  {
+    "title": "Family Holiday Package",
+    "category": "custom",
+    "purpose": "Family",
+    "duration": "6 Days",
+    "price": 16999
+  },
+  {
+    "title": "Weekend Getaway",
+    "category": "custom",
+    "purpose": "Leisure",
+    "duration": "2 Days",
+    "price": 4999
+  },
+  {
+    "title": "Ultimate Uttarakhand Tour",
+    "category": "custom",
+    "purpose": "Adventure",
+    "duration": "15 Days",
+    "price": 39999
+  }
+]

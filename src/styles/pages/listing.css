@@ -1,0 +1,16 @@
+@layer pages {
+  /* Packages & adventures */
+  .listing { display: grid; gap: var(--s-6); align-items: start; }
+  @media (min-width: 960px) { .listing { grid-template-columns: 280px 1fr; } }
+  .filters {
+    display: grid; gap: var(--s-5); padding: var(--s-5); border-radius: var(--radius);
+    background: var(--card); border: 1px solid var(--line);
+  }
+  @media (min-width: 960px) { .filters { position: sticky; top: 110px; } }
+  .filters .field > span { margin-bottom: 2px; }
+  .results__count { color: var(--muted); margin-bottom: var(--s-5); }
+  .results__count b { color: var(--meadow-deep); font-family: var(--font-display); font-size: var(--fs-lg); }
+  .results__grid .trek { animation-duration: 0.7s; }
+  .adv-grid .adv { animation-duration: 0.7s; }
+  .trip-grid { align-items: start; }
+}

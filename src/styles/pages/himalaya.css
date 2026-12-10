@@ -1,0 +1,69 @@
+@layer pages {
+  /* ---------- Ridge: snow peaks and bugyal slopes ---------- */
+  .ridge { position: absolute; left: 0; bottom: 0; width: 100%; height: clamp(160px, 28vw, 340px); pointer-events: none; }
+  .ridge path { transform-box: fill-box; }
+  .ridge__far { fill: rgba(170, 210, 232, 0.5); animation: ridge-drift 60s ease-in-out infinite alternate; }
+  .ridge__mid { fill: #4f7a88; animation: ridge-drift 45s ease-in-out infinite alternate-reverse; }
+  .ridge__snow { fill: #ffffff; opacity: 0.95; animation: ridge-drift 45s ease-in-out infinite alternate-reverse; }
+  .ridge__near { fill: #3f7d3a; animation: ridge-drift 30s ease-in-out infinite alternate; }
+  .ridge__front { fill: #2c5e2b; }
+  @keyframes ridge-drift { from { transform: translateX(-14px); } to { transform: translateX(14px); } }
+
+  /* ---------- Snowfall ---------- */
+  .snowfall { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; }
+  .snowfall span {
+    position: absolute; top: -10px; display: block; border-radius: 50%;
+    background: #ffffff; opacity: 0.75; animation: snow-fall linear infinite;
+    box-shadow: 0 0 6px rgba(255, 255, 255, 0.6);
+  }
+  @keyframes snow-fall {
+    0% { transform: translate3d(0, -10px, 0); }
+    50% { transform: translate3d(14px, 50vh, 0); }
+    100% { transform: translate3d(-8px, 105vh, 0); }
+  }
+
+  /* ---------- Prayer flags ---------- */
+  .flags {
+    position: absolute; top: 0; left: 0; right: 0; height: 90px; z-index: 1;
+    display: flex; justify-content: space-evenly; align-items: flex-start; pointer-events: none;
+    background: linear-gradient(transparent 46px, rgba(255,255,255,0.45) 46px, rgba(255,255,255,0.45) 47px, transparent 47px);
+  }
+  .flag {
+    width: 26px; height: 30px; margin-top: 44px; clip-path: polygon(0 0, 100% 0, 50% 100%);
+    transform-origin: top center; animation: flag-sway 3.6s ease-in-out infinite;
+    opacity: 0.92;
+  }
+  @keyframes flag-sway {
+    0%, 100% { transform: rotate(-6deg) skewX(-4deg); }
+    50% { transform: rotate(6deg) skewX(4deg); }
+  }
+  @media (max-width: 720px) { .flag { width: 18px; height: 22px; } }
+
+  /* ---------- Clouds ---------- */
+  .cloud {
+    position: absolute; border-radius: 999px; pointer-events: none; z-index: 0;
+    background: radial-gradient(closest-side, rgba(255,255,255,0.35), transparent); filter: blur(6px);
+    animation: cloud-drift 42s linear infinite alternate;
+  }
+  .cloud--a { width: 420px; height: 120px; top: 28%; left: -10%; }
+  .cloud--b { width: 360px; height: 100px; top: 52%; right: -8%; animation-duration: 56s; animation-direction: alternate-reverse; }
+  @keyframes cloud-drift { to { transform: translateX(60px); } }
+
+  /* ---------- Bugyal wave edge on tinted sections ---------- */
+  .section--tinted::before {
+    content: ""; position: absolute; left: 0; right: 0; top: -54px; height: 56px; pointer-events: none;
+    background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 56' preserveAspectRatio='none'><path d='M0 56 L0 30 Q180 6 360 26 T720 22 T1080 26 T1440 14 L1440 56Z' fill='%23e9f2ec'/></svg>") no-repeat bottom / 100% 100%;
+  }
+}
+
+/* ---------- Mountain edge on inner page headers ---------- */
+@layer pages {
+  .page-head::after {
+    content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 110px; pointer-events: none;
+    background:
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 110' preserveAspectRatio='none'><path d='M0 110 L0 70 L130 30 L240 62 L360 8 L470 56 L590 26 L700 64 L820 14 L950 60 L1070 22 L1190 58 L1300 28 L1440 66 L1440 110Z' fill='%23c9dfe9'/><path d='M360 8 L382 34 L370 28 L360 40 L348 28 L338 34Z M820 14 L842 40 L830 34 L820 46 L808 34 L798 40Z' fill='%23ffffff'/></svg>") no-repeat bottom / 100% 100%,
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 60' preserveAspectRatio='none'><path d='M0 60 L0 36 C220 14 420 40 640 30 S1020 20 1240 38 S1400 34 1440 30 L1440 60Z' fill='%234f8a3c'/></svg>") no-repeat bottom / 100% 100%;
+  }
+  .page-head { padding-bottom: 150px; }
+  .page-head .container { position: relative; z-index: 1; }
+}

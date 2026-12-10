@@ -1,0 +1,11 @@
+@layer pages {
+  .trip { display: grid; gap: var(--s-4); }
+  .trip__head { display: flex; justify-content: space-between; align-items: flex-start; gap: var(--s-3); }
+  .trip__head h3 { font-size: var(--fs-xl); margin-top: 2px; }
+  .trip__meta { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--s-2); color: var(--text); font-size: var(--fs-sm); }
+  .trip__foot {
+    display: flex; justify-content: space-between; align-items: center; gap: var(--s-3);
+    padding-top: var(--s-4); border-top: 1px dashed var(--line);
+  }
+  .trip__total { font-family: var(--font-display); font-size: var(--fs-xl); color: var(--meadow-deep); }
+}
